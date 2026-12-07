@@ -1,0 +1,202 @@
+[
+  {
+    "advisory": "GHSA-pr58-cqg9-j6fc",
+    "url": "https://github.com/avo-hq/avo/security/advisories/GHSA-pr58-cqg9-j6fc",
+    "published": "2026-12-07",
+    "repository": "avo-hq/avo",
+    "summary": "Stored XSS through field help text on Avo 4",
+    "severity": "medium",
+    "cwes": [
+      "CWE-79"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "avo",
+        "vulnerable": ">= 4.0.0.beta.1, < 4.5.1",
+        "patched": "4.5.1"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-763x-5938-qwp2",
+    "url": "https://github.com/avo-hq/avo/security/advisories/GHSA-763x-5938-qwp2",
+    "published": "2026-12-07",
+    "repository": "avo-hq/avo",
+    "summary": "Stored XSS through the action name in the Actions dropdown",
+    "severity": "medium",
+    "cwes": [
+      "CWE-79"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "avo",
+        "vulnerable": ">= 3.5.6, < 3.35.2",
+        "patched": "3.35.2"
+      },
+      {
+        "ecosystem": "RubyGems",
+        "package": "avo",
+        "vulnerable": ">= 4.0.0.beta.1, < 4.5.2",
+        "patched": "4.5.2"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-588g-rm6g-9xrw",
+    "url": "https://github.com/avo-hq/avo/security/advisories/GHSA-588g-rm6g-9xrw",
+    "published": "2026-12-07",
+    "repository": "avo-hq/avo",
+    "summary": "Create-through-parent params write belongs_to foreign keys past `disabled:` and `attach_scope`",
+    "severity": "low",
+    "cwes": [
+      "CWE-639",
+      "CWE-915"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "avo",
+        "vulnerable": ">= 1.20.0, < 3.35.3",
+        "patched": "3.35.3"
+      },
+      {
+        "ecosystem": "RubyGems",
+        "package": "avo",
+        "vulnerable": ">= 4.0.0.beta.1, < 4.5.3",
+        "patched": "4.5.3"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-ghqf-g6r6-74qp",
+    "url": "https://github.com/httprb/http/security/advisories/GHSA-ghqf-g6r6-74qp",
+    "published": "2026-12-06",
+    "repository": "httprb/http",
+    "summary": "apply_cookies sends every jar cookie on a cross-origin redirect, leaking session cookies",
+    "severity": "medium",
+    "cwes": [
+      "CWE-200"
+    ],
+    "credit": "analyst",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "http",
+        "vulnerable": ">= 6.0.0, < 6.0.5",
+        "patched": "6.0.5"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-fwrf-4qxv-qph3",
+    "url": "https://github.com/shrinerb/shrine/security/advisories/GHSA-fwrf-4qxv-qph3",
+    "published": "2026-12-06",
+    "repository": "shrinerb/shrine",
+    "summary": "shrine derivation_endpoint: options read from an unsigned GET body bypass the URL signature (expiry, and with `upload: true` on FileSystem, overwrite / read of other stored files)",
+    "severity": "high",
+    "cwes": [
+      "CWE-22",
+      "CWE-345"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "shrine",
+        "vulnerable": ">= 2.15.0, < 3.12.1",
+        "patched": "3.12.1"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-5hp9-2p37-89mq",
+    "url": "https://github.com/minimagick/minimagick/security/advisories/GHSA-5hp9-2p37-89mq",
+    "published": "2026-12-06",
+    "repository": "minimagick/minimagick",
+    "summary": "Tool#stack dispatches hash keys as Ruby methods, allowing code execution",
+    "severity": "high",
+    "cwes": [
+      "CWE-94"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "mini_magick",
+        "vulnerable": ">= 4.11.0, <= 5.4.0",
+        "patched": "5.4.1"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-5943-vhvr-v4cv",
+    "url": "https://github.com/jeremyevans/sequel/security/advisories/GHSA-5943-vhvr-v4cv",
+    "published": "2026-12-06",
+    "repository": "jeremyevans/sequel",
+    "summary": "Sequel::Model decimal values from forms expand exponent strings into huge SQL literals",
+    "severity": "medium",
+    "cwes": [
+      "CWE-400"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "sequel",
+        "vulnerable": "<= 5.111.0",
+        "patched": "5.111.1"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-9826-j357-9v6x",
+    "url": "https://github.com/letoribo/mcp-graphql-enhanced/security/advisories/GHSA-9826-j357-9v6x",
+    "published": "2026-11-27",
+    "repository": "letoribo/mcp-graphql-enhanced",
+    "summary": "Credential leak: configured HEADERS are sent to any GraphQL endpoint a tool call names",
+    "severity": "medium",
+    "cwes": [
+      "CWE-522"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "npm",
+        "package": "@letoribo/mcp-graphql-enhanced",
+        "vulnerable": ">= 4.15.0, <= 4.18.0",
+        "patched": "5.0.0"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-m2gp-mw28-29mh",
+    "url": "https://github.com/avo-hq/avo/security/advisories/GHSA-m2gp-mw28-29mh",
+    "published": "2026-11-25",
+    "repository": "avo-hq/avo",
+    "summary": "Stored XSS through the radio field's index and show pages on Avo 3",
+    "severity": "high",
+    "cwes": [
+      "CWE-79"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "avo",
+        "vulnerable": ">= 3.14.1, < 3.34.4",
+        "patched": "3.34.4"
+      },
+      {
+        "ecosystem": "RubyGems",
+        "package": "avo",
+        "vulnerable": ">= 4.0.0.beta.1, < 4.0.0.beta.17",
+        "patched": "4.0.0.beta.17"
+      }
+    ]
+  }
+]
