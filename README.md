@@ -8,14 +8,21 @@ coordinated disclosure are not included until they are public.
 
 | Published | Package | Advisory | Severity | Vulnerable | Patched | Credit |
 |---|---|---|---|---|---|---|
+| 2026-12-09 | `alchemy_cms` (RubyGems) | [GHSA-5p8g-6282-pjfh](https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-5p8g-6282-pjfh)<br>Missing authorization on the admin Files and Menus pages discloses draft and members-only pages | Medium | `>= 7.4.16, < 8.3.13`<br>`>= 8.4.0, < 8.4.8` | `8.3.13`<br>`8.4.8` | Reporter |
 | 2026-12-07 | `avo` (RubyGems) | [GHSA-pr58-cqg9-j6fc](https://github.com/avo-hq/avo/security/advisories/GHSA-pr58-cqg9-j6fc)<br>Stored XSS through field help text on Avo 4 | Medium | `>= 4.0.0.beta.1, < 4.5.1` | `4.5.1` | Reporter |
 | 2026-12-07 | `avo` (RubyGems) | [GHSA-763x-5938-qwp2](https://github.com/avo-hq/avo/security/advisories/GHSA-763x-5938-qwp2)<br>Stored XSS through the action name in the Actions dropdown | Medium | `>= 3.5.6, < 3.35.2`<br>`>= 4.0.0.beta.1, < 4.5.2` | `3.35.2`<br>`4.5.2` | Reporter |
 | 2026-12-07 | `avo` (RubyGems) | [GHSA-588g-rm6g-9xrw](https://github.com/avo-hq/avo/security/advisories/GHSA-588g-rm6g-9xrw)<br>Create-through-parent params write belongs_to foreign keys past `disabled:` and `attach_scope` | Low | `>= 1.20.0, < 3.35.3`<br>`>= 4.0.0.beta.1, < 4.5.3` | `3.35.3`<br>`4.5.3` | Reporter |
-| 2026-12-06 | `http` (RubyGems) | [GHSA-ghqf-g6r6-74qp](https://github.com/httprb/http/security/advisories/GHSA-ghqf-g6r6-74qp)<br>apply_cookies sends every jar cookie on a cross-origin redirect, leaking session cookies | Medium | `>= 6.0.0, < 6.0.5` | `6.0.5` | Analyst |
+| 2026-12-06 | `http` (RubyGems) | [GHSA-ghqf-g6r6-74qp](https://github.com/httprb/http/security/advisories/GHSA-ghqf-g6r6-74qp)<br>apply_cookies sends every jar cookie on a cross-origin redirect, leaking session cookies | Medium | `>= 6.0.0, < 6.0.5` | `6.0.5` | Analyst [¹](#note-1) |
 | 2026-12-06 | `shrine` (RubyGems) | [GHSA-fwrf-4qxv-qph3](https://github.com/shrinerb/shrine/security/advisories/GHSA-fwrf-4qxv-qph3)<br>shrine derivation_endpoint: options read from an unsigned GET body bypass the URL signature (expiry, and with `upload: true` on FileSystem, overwrite / read of other stored files) | High | `>= 2.15.0, < 3.12.1` | `3.12.1` | Reporter |
-| 2026-12-06 | `mini_magick` (RubyGems) | [GHSA-5hp9-2p37-89mq](https://github.com/minimagick/minimagick/security/advisories/GHSA-5hp9-2p37-89mq)<br>Tool#stack dispatches hash keys as Ruby methods, allowing code execution | High | `>= 4.11.0, <= 5.4.0` | `5.4.1` | Reporter |
+| 2026-12-06 | `mini_magick` (RubyGems) | [GHSA-5hp9-2p37-89mq](https://github.com/minimagick/minimagick/security/advisories/GHSA-5hp9-2p37-89mq)<br>Tool#stack dispatches hash keys as Ruby methods, allowing code execution | High | `>= 4.11.0, <= 5.4.0` | `5.4.1` | Reporter [²](#note-2) |
 | 2026-12-06 | `sequel` (RubyGems) | [GHSA-5943-vhvr-v4cv](https://github.com/jeremyevans/sequel/security/advisories/GHSA-5943-vhvr-v4cv)<br>Sequel::Model decimal values from forms expand exponent strings into huge SQL literals | Medium | `<= 5.111.0` | `5.111.1` | Reporter |
+| 2026-11-30 | `ai-cache` (Higress plugin) | [GHSA-qm3q-7mqj-v688](https://github.com/higress-group/higress/security/advisories/GHSA-qm3q-7mqj-v688)<br>Higress ai-cache: default vector threshold accepts any cached answer, leaking one consumer's data to every other consumer | Medium | `<= 2.0.3` | `2.0.4` | Reporter |
 | 2026-11-27 | `@letoribo/mcp-graphql-enhanced` (npm) | [GHSA-9826-j357-9v6x](https://github.com/letoribo/mcp-graphql-enhanced/security/advisories/GHSA-9826-j357-9v6x)<br>Credential leak: configured HEADERS are sent to any GraphQL endpoint a tool call names | Medium | `>= 4.15.0, <= 4.18.0` | `5.0.0` | Reporter |
 | 2026-11-25 | `avo` (RubyGems) | [GHSA-m2gp-mw28-29mh](https://github.com/avo-hq/avo/security/advisories/GHSA-m2gp-mw28-29mh)<br>Stored XSS through the radio field's index and show pages on Avo 3 | High | `>= 3.14.1, < 3.34.4`<br>`>= 4.0.0.beta.1, < 4.0.0.beta.17` | `3.34.4`<br>`4.0.0.beta.17` | Reporter |
+
+Notes:
+
+1. <a id="note-1"></a>**Duplicate, co-credited.** The issue was first reported by [@NotAFlightRisk](https://github.com/NotAFlightRisk). My independent report was closed as a duplicate, and the maintainers added me to this advisory as analyst.
+2. <a id="note-2"></a>**Moved upstream.** I reported this to `image_processing`. The maintainer fixed the root cause in `mini_magick` and published the advisory there, crediting me as reporter.
 
 Machine-readable list: [advisories.json](advisories.json).

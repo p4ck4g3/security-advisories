@@ -1,5 +1,31 @@
 [
   {
+    "advisory": "GHSA-5p8g-6282-pjfh",
+    "url": "https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-5p8g-6282-pjfh",
+    "published": "2026-12-09",
+    "repository": "AlchemyCMS/alchemy_cms",
+    "summary": "Missing authorization on the admin Files and Menus pages discloses draft and members-only pages",
+    "severity": "medium",
+    "cwes": [
+      "CWE-862"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "alchemy_cms",
+        "vulnerable": ">= 7.4.16, < 8.3.13",
+        "patched": "8.3.13"
+      },
+      {
+        "ecosystem": "RubyGems",
+        "package": "alchemy_cms",
+        "vulnerable": ">= 8.4.0, < 8.4.8",
+        "patched": "8.4.8"
+      }
+    ]
+  },
+  {
     "advisory": "GHSA-pr58-cqg9-j6fc",
     "url": "https://github.com/avo-hq/avo/security/advisories/GHSA-pr58-cqg9-j6fc",
     "published": "2026-12-07",
@@ -90,7 +116,8 @@
         "vulnerable": ">= 6.0.0, < 6.0.5",
         "patched": "6.0.5"
       }
-    ]
+    ],
+    "note": "Duplicate: the issue was first reported by @NotAFlightRisk. My independent report was closed as a duplicate and the maintainers added me to this advisory as analyst."
   },
   {
     "advisory": "GHSA-fwrf-4qxv-qph3",
@@ -131,7 +158,8 @@
         "vulnerable": ">= 4.11.0, <= 5.4.0",
         "patched": "5.4.1"
       }
-    ]
+    ],
+    "note": "Reported to image_processing; the maintainer fixed the root cause in mini_magick and published the advisory there, crediting me as reporter."
   },
   {
     "advisory": "GHSA-5943-vhvr-v4cv",
@@ -150,6 +178,27 @@
         "package": "sequel",
         "vulnerable": "<= 5.111.0",
         "patched": "5.111.1"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-qm3q-7mqj-v688",
+    "url": "https://github.com/higress-group/higress/security/advisories/GHSA-qm3q-7mqj-v688",
+    "published": "2026-11-30",
+    "repository": "higress-group/higress",
+    "summary": "Higress ai-cache: default vector threshold accepts any cached answer, leaking one consumer's data to every other consumer",
+    "severity": "medium",
+    "cwes": [
+      "CWE-524",
+      "CWE-1188"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "other",
+        "package": "ai-cache",
+        "vulnerable": "<= 2.0.3",
+        "patched": "2.0.4"
       }
     ]
   },
