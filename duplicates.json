@@ -1,0 +1,32 @@
+[
+  {
+    "package": "axios",
+    "ecosystem": "npm",
+    "advisory": null,
+    "fix": [
+      "https://github.com/axios/axios/pull/11472",
+      "https://github.com/axios/axios/pull/11517"
+    ],
+    "fixed": "2026-12-02",
+    "patched": [
+      "0.36.0",
+      "1.22.0"
+    ],
+    "credit": "reporter (on the earlier report's advisory, not published yet)",
+    "note": "Closed as a duplicate of an earlier private report."
+  },
+  {
+    "package": "actionview",
+    "ecosystem": "RubyGems",
+    "advisory": "GHSA-68p9-83h6-5wpj",
+    "cve": "CVE-2026-126069",
+    "url": "https://github.com/advisories/GHSA-68p9-83h6-5wpj",
+    "fixed": "2026-11-12",
+    "patched": [
+      "8.0.5.2",
+      "8.1.4.1"
+    ],
+    "credit": null,
+    "note": "Closed as a duplicate: another researcher reported it first."
+  }
+]
