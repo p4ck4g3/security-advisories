@@ -28,4 +28,14 @@ Notes:
 2. <a id="note-2"></a>**Moved upstream.** I reported this to `image_processing`. The maintainer fixed the root cause in `mini_magick` and published the advisory there, crediting me as reporter.
 3. <a id="note-3"></a>**Reported through the F5 vulnerability disclosure program.** The CVE record lists F5 as finder.
 
-Machine-readable list: [advisories.json](advisories.json).
+## Duplicates (already fixed)
+
+Reports of mine that were closed as duplicates of an earlier report and are fixed in a released version.
+I am not credited on these (except where noted); they are listed for the record only.
+
+| Fixed | Package | Advisory / fix | Patched | Note |
+|---|---|---|---|---|
+| 2026-12-02 | `axios` (npm) | No advisory published yet; fixed in [axios/axios#11472](https://github.com/axios/axios/pull/11472) and [axios/axios#11517](https://github.com/axios/axios/pull/11517) | `0.36.0`<br>`1.22.0` | Closed as a duplicate of an earlier private report; the maintainers added me to that report's advisory, which is not published yet. |
+| 2026-11-12 | `actionview` (RubyGems) | [GHSA-68p9-83h6-5wpj](https://github.com/advisories/GHSA-68p9-83h6-5wpj) / [CVE-2026-126069](https://www.cve.org/CVERecord?id=CVE-2026-126069) | `8.0.5.2`<br>`8.1.4.1` | Closed as a duplicate: another researcher reported it first. |
+
+Machine-readable lists: [advisories.json](advisories.json), [duplicates.json](duplicates.json).
