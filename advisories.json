@@ -1,5 +1,44 @@
 [
   {
+    "advisory": "GHSA-qfc7-5qm2-73gf",
+    "url": "https://github.com/janko/rodauth-rails/security/advisories/GHSA-qfc7-5qm2-73gf",
+    "published": "2026-12-11",
+    "repository": "janko/rodauth-rails",
+    "severity": "medium",
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "rodauth-rails",
+        "vulnerable": "<= 2.2.3",
+        "patched": "2.2.4"
+      }
+    ]
+  },
+  {
+    "advisory": "CVE-2026-141135",
+    "url": "https://www.cve.org/CVERecord?id=CVE-2026-141135",
+    "published": "2026-12-09",
+    "repository": "nginx/nginx",
+    "severity": "medium",
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "other",
+        "package": "nginx",
+        "vulnerable": ">= 1.25.0, < 1.30.9",
+        "patched": "1.30.9"
+      },
+      {
+        "ecosystem": "other",
+        "package": "nginx",
+        "vulnerable": ">= 1.31.0, < 1.31.11",
+        "patched": "1.31.11"
+      }
+    ],
+    "note": "Reported through the F5 vulnerability disclosure program. The CVE record lists F5 as finder."
+  },
+  {
     "advisory": "GHSA-5p8g-6282-pjfh",
     "url": "https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-5p8g-6282-pjfh",
     "published": "2026-12-09",

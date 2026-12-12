@@ -1,13 +1,15 @@
 # Security advisories
 
 Public security advisories for open-source packages that I reported (or contributed to as analyst),
-published by the projects' maintainers through GitHub Security Advisories.
+published by the projects' maintainers through GitHub Security Advisories or the vendor's CVE process.
 
 Only advisories the maintainers have already published are listed here. Reports still under
 coordinated disclosure are not included until they are public.
 
 | Published | Package | Advisory | Severity | Vulnerable | Patched | Credit |
 |---|---|---|---|---|---|---|
+| 2026-12-11 | `rodauth-rails` (RubyGems) | [GHSA-qfc7-5qm2-73gf](https://github.com/janko/rodauth-rails/security/advisories/GHSA-qfc7-5qm2-73gf) | Medium | `<= 2.2.3` | `2.2.4` | Reporter |
+| 2026-12-09 | `nginx` | [CVE-2026-141135](https://www.cve.org/CVERecord?id=CVE-2026-141135) | Medium | `1.25.0 - 1.31.10` | `1.30.9`<br>`1.31.11` | Reporter [³](#note-3) |
 | 2026-12-09 | `alchemy_cms` (RubyGems) | [GHSA-5p8g-6282-pjfh](https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-5p8g-6282-pjfh)<br>Missing authorization on the admin Files and Menus pages discloses draft and members-only pages | Medium | `>= 7.4.16, < 8.3.13`<br>`>= 8.4.0, < 8.4.8` | `8.3.13`<br>`8.4.8` | Reporter |
 | 2026-12-07 | `avo` (RubyGems) | [GHSA-pr58-cqg9-j6fc](https://github.com/avo-hq/avo/security/advisories/GHSA-pr58-cqg9-j6fc)<br>Stored XSS through field help text on Avo 4 | Medium | `>= 4.0.0.beta.1, < 4.5.1` | `4.5.1` | Reporter |
 | 2026-12-07 | `avo` (RubyGems) | [GHSA-763x-5938-qwp2](https://github.com/avo-hq/avo/security/advisories/GHSA-763x-5938-qwp2)<br>Stored XSS through the action name in the Actions dropdown | Medium | `>= 3.5.6, < 3.35.2`<br>`>= 4.0.0.beta.1, < 4.5.2` | `3.35.2`<br>`4.5.2` | Reporter |
@@ -24,5 +26,6 @@ Notes:
 
 1. <a id="note-1"></a>**Duplicate, co-credited.** The issue was first reported by [@NotAFlightRisk](https://github.com/NotAFlightRisk). My independent report was closed as a duplicate, and the maintainers added me to this advisory as analyst.
 2. <a id="note-2"></a>**Moved upstream.** I reported this to `image_processing`. The maintainer fixed the root cause in `mini_magick` and published the advisory there, crediting me as reporter.
+3. <a id="note-3"></a>**Reported through the F5 vulnerability disclosure program.** The CVE record lists F5 as finder.
 
 Machine-readable list: [advisories.json](advisories.json).
