@@ -8,6 +8,7 @@ coordinated disclosure are not included until they are public.
 
 | Published | Package | Advisory | Severity | Vulnerable | Patched | Credit |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | `protocol-rack` (RubyGems) | [GHSA-rqf6-ghmm-r36j](https://github.com/socketry/protocol-rack/security/advisories/GHSA-rqf6-ghmm-r36j)<br>Failed `rack.input` read leaves HTTP/1 connections open, allowing connection and memory exhaustion. | High | `< 0.23.1` | `0.23.1` | Reporter |
 | 2026-12-11 | `rodauth-rails` (RubyGems) | [GHSA-qfc7-5qm2-73gf](https://github.com/janko/rodauth-rails/security/advisories/GHSA-qfc7-5qm2-73gf) | Medium | `<= 2.2.3` | `2.2.4` | Reporter |
 | 2026-12-09 | `alchemy_cms` (RubyGems) | [GHSA-5p8g-6282-pjfh](https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-5p8g-6282-pjfh)<br>Missing authorization on the admin Files and Menus pages discloses draft and members-only pages | Medium | `>= 7.4.16, < 8.3.13`<br>`>= 8.4.0, < 8.4.8` | `8.3.13`<br>`8.4.8` | Reporter |
 | 2026-12-07 | `avo` (RubyGems) | [GHSA-pr58-cqg9-j6fc](https://github.com/avo-hq/avo/security/advisories/GHSA-pr58-cqg9-j6fc)<br>Stored XSS through field help text on Avo 4 | Medium | `>= 4.0.0.beta.1, < 4.5.1` | `4.5.1` | Reporter |

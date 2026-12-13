@@ -1,5 +1,26 @@
 [
   {
+    "advisory": "GHSA-rqf6-ghmm-r36j",
+    "url": "https://github.com/socketry/protocol-rack/security/advisories/GHSA-rqf6-ghmm-r36j",
+    "published": "2026-12-13",
+    "repository": "socketry/protocol-rack",
+    "summary": "Failed `rack.input` read leaves HTTP/1 connections open, allowing connection and memory exhaustion.",
+    "severity": "high",
+    "cwes": [
+      "CWE-400",
+      "CWE-772"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "protocol-rack",
+        "vulnerable": "< 0.23.1",
+        "patched": "0.23.1"
+      }
+    ]
+  },
+  {
     "advisory": "GHSA-qfc7-5qm2-73gf",
     "url": "https://github.com/janko/rodauth-rails/security/advisories/GHSA-qfc7-5qm2-73gf",
     "published": "2026-12-11",
