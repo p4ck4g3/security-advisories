@@ -1,5 +1,26 @@
 [
   {
+    "advisory": "GHSA-853h-j857-jr2j",
+    "url": "https://github.com/janko/down/security/advisories/GHSA-853h-j857-jr2j",
+    "published": "2026-12-13",
+    "repository": "janko/down",
+    "summary": "Down::NetHttp: max_size does not limit redirects, so one URL can use gigabytes of memory",
+    "severity": "medium",
+    "cwes": [
+      "CWE-409",
+      "CWE-770"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "down",
+        "vulnerable": ">= 6.1.0, <= 6.1.2",
+        "patched": "6.1.3"
+      }
+    ]
+  },
+  {
     "advisory": "GHSA-rqf6-ghmm-r36j",
     "url": "https://github.com/socketry/protocol-rack/security/advisories/GHSA-rqf6-ghmm-r36j",
     "published": "2026-12-13",

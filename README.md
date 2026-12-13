@@ -8,6 +8,7 @@ coordinated disclosure are not included until they are public.
 
 | Published | Package | Advisory | Severity | Vulnerable | Patched | Credit |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | `down` (RubyGems) | [GHSA-853h-j857-jr2j](https://github.com/janko/down/security/advisories/GHSA-853h-j857-jr2j)<br>Down::NetHttp: max_size does not limit redirects, so one URL can use gigabytes of memory | Medium | `>= 6.1.0, <= 6.1.2` | `6.1.3` | Reporter |
 | 2026-12-13 | `protocol-rack` (RubyGems) | [GHSA-rqf6-ghmm-r36j](https://github.com/socketry/protocol-rack/security/advisories/GHSA-rqf6-ghmm-r36j)<br>Failed `rack.input` read leaves HTTP/1 connections open, allowing connection and memory exhaustion. | High | `< 0.23.1` | `0.23.1` | Reporter |
 | 2026-12-11 | `rodauth-rails` (RubyGems) | [GHSA-qfc7-5qm2-73gf](https://github.com/janko/rodauth-rails/security/advisories/GHSA-qfc7-5qm2-73gf) | Medium | `<= 2.2.3` | `2.2.4` | Reporter |
 | 2026-12-09 | `alchemy_cms` (RubyGems) | [GHSA-5p8g-6282-pjfh](https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-5p8g-6282-pjfh)<br>Missing authorization on the admin Files and Menus pages discloses draft and members-only pages | Medium | `>= 7.4.16, < 8.3.13`<br>`>= 8.4.0, < 8.4.8` | `8.3.13`<br>`8.4.8` | Reporter |
