@@ -8,6 +8,9 @@ coordinated disclosure are not included until they are public.
 
 | Published | Package | Advisory | Severity | Vulnerable | Patched | Credit |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | `excon` (RubyGems) | [GHSA-fr63-34gf-g4xj](https://github.com/excon/excon/security/advisories/GHSA-fr63-34gf-g4xj)<br>excon: a server can keep a client busy for minutes with repeated headers, ignoring :timeout | Medium | `<= 1.16.0` | `1.17.0` | Reporter |
+| 2026-12-19 | `rails_admin` (RubyGems) | [GHSA-qwcw-956x-6245](https://github.com/railsadminteam/rails_admin/security/advisories/GHSA-qwcw-956x-6245)<br>rails_admin: an update the authorization refuses leaves its association changes written | Medium | `>= 2.0.0.rc, <= 3.3.1`<br>`>= 4.0.0.beta, < 4.0.0.rc2` | `3.3.2`<br>`4.0.0.rc2` | Reporter |
+| 2026-12-19 | `rails_admin` (RubyGems) | [GHSA-qj9h-wg43-pvm5](https://github.com/railsadminteam/rails_admin/security/advisories/GHSA-qj9h-wg43-pvm5)<br>rails_admin: the history pages, and an empty policy scope on Mongoid, show records outside the user's authorization scope | Medium | `<= 3.3.1`<br>`>= 4.0.0.beta, < 4.0.0.rc2` | `3.3.2`<br>`4.0.0.rc2` | Reporter |
 | 2026-12-13 | `down` (RubyGems) | [GHSA-853h-j857-jr2j](https://github.com/janko/down/security/advisories/GHSA-853h-j857-jr2j)<br>Down::NetHttp: max_size does not limit redirects, so one URL can use gigabytes of memory | Medium | `>= 6.1.0, <= 6.1.2` | `6.1.3` | Reporter |
 | 2026-12-13 | `protocol-rack` (RubyGems) | [GHSA-rqf6-ghmm-r36j](https://github.com/socketry/protocol-rack/security/advisories/GHSA-rqf6-ghmm-r36j)<br>Failed `rack.input` read leaves HTTP/1 connections open, allowing connection and memory exhaustion. | High | `< 0.23.1` | `0.23.1` | Reporter |
 | 2026-12-11 | `rodauth-rails` (RubyGems) | [GHSA-qfc7-5qm2-73gf](https://github.com/janko/rodauth-rails/security/advisories/GHSA-qfc7-5qm2-73gf) | Medium | `<= 2.2.3` | `2.2.4` | Reporter |

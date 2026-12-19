@@ -1,5 +1,77 @@
 [
   {
+    "advisory": "GHSA-fr63-34gf-g4xj",
+    "url": "https://github.com/excon/excon/security/advisories/GHSA-fr63-34gf-g4xj",
+    "published": "2026-12-19",
+    "repository": "excon/excon",
+    "summary": "excon: a server can keep a client busy for minutes with repeated headers, ignoring :timeout",
+    "severity": "medium",
+    "cwes": [
+      "CWE-407"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "excon",
+        "vulnerable": "<= 1.16.0",
+        "patched": "1.17.0"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-qwcw-956x-6245",
+    "url": "https://github.com/railsadminteam/rails_admin/security/advisories/GHSA-qwcw-956x-6245",
+    "published": "2026-12-19",
+    "repository": "railsadminteam/rails_admin",
+    "summary": "rails_admin: an update the authorization refuses leaves its association changes written",
+    "severity": "medium",
+    "cwes": [
+      "CWE-863"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "rails_admin",
+        "vulnerable": ">= 2.0.0.rc, <= 3.3.1",
+        "patched": "3.3.2"
+      },
+      {
+        "ecosystem": "RubyGems",
+        "package": "rails_admin",
+        "vulnerable": ">= 4.0.0.beta, < 4.0.0.rc2",
+        "patched": "4.0.0.rc2"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-qj9h-wg43-pvm5",
+    "url": "https://github.com/railsadminteam/rails_admin/security/advisories/GHSA-qj9h-wg43-pvm5",
+    "published": "2026-12-19",
+    "repository": "railsadminteam/rails_admin",
+    "summary": "rails_admin: the history pages, and an empty policy scope on Mongoid, show records outside the user's authorization scope",
+    "severity": "medium",
+    "cwes": [
+      "CWE-863"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "rails_admin",
+        "vulnerable": "<= 3.3.1",
+        "patched": "3.3.2"
+      },
+      {
+        "ecosystem": "RubyGems",
+        "package": "rails_admin",
+        "vulnerable": ">= 4.0.0.beta, < 4.0.0.rc2",
+        "patched": "4.0.0.rc2"
+      }
+    ]
+  },
+  {
     "advisory": "GHSA-853h-j857-jr2j",
     "url": "https://github.com/janko/down/security/advisories/GHSA-853h-j857-jr2j",
     "published": "2026-12-13",
