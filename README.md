@@ -8,6 +8,7 @@ coordinated disclosure are not included until they are public.
 
 | Published | Package | Advisory | Severity | Vulnerable | Patched | Credit |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | `axios` (npm) | [GHSA-vwp8-gcp6-rrjw](https://github.com/axios/axios/security/advisories/GHSA-vwp8-gcp6-rrjw)<br>Axios Node.js HTTP adapter uses proxy environment variables inherited from a polluted Object.prototype | High | `>= 1.0.0, <= 1.21.0`<br>`>= 0.14.0, <= 0.34.0` | `1.22.0`<br>`0.36.0` | Reporter [³](#note-3) |
 | 2026-12-21 | `carrierwave` (RubyGems) | [GHSA-563m-v72w-m489](https://github.com/carrierwaveuploader/carrierwave/security/advisories/GHSA-563m-v72w-m489)<br>carrierwave: content_type_allowlist approves a type the stored file is never served as (stored XSS on File storage) | Medium | `< 3.1.5`<br>`>= 4.0.0.beta, < 4.0.0.rc2` | `3.1.5`<br>`4.0.0.rc2` | Reporter |
 | 2026-12-21 | `carrierwave` (RubyGems) | [GHSA-r5h3-w88f-vgwr](https://github.com/carrierwaveuploader/carrierwave/security/advisories/GHSA-r5h3-w88f-vgwr)<br>CarrierWave remote URL download reads the whole body into memory and the cache before size_range is checked | Medium | `< 3.1.5`<br>`>= 4.0.0.beta, < 4.0.0.rc2` | `3.1.5`<br>`4.0.0.rc2` | Reporter |
 | 2026-12-19 | `excon` (RubyGems) | [GHSA-fr63-34gf-g4xj](https://github.com/excon/excon/security/advisories/GHSA-fr63-34gf-g4xj)<br>excon: a server can keep a client busy for minutes with repeated headers, ignoring :timeout | Medium | `<= 1.16.0` | `1.17.0` | Reporter |
@@ -32,6 +33,7 @@ Notes:
 
 1. <a id="note-1"></a>**Duplicate, co-credited.** The issue was first reported by [@NotAFlightRisk](https://github.com/NotAFlightRisk). My independent report was closed as a duplicate, and the maintainers added me to this advisory as analyst.
 2. <a id="note-2"></a>**Moved upstream.** I reported this to `image_processing`. The maintainer fixed the root cause in `mini_magick` and published the advisory there, crediting me as reporter.
+3. <a id="note-3"></a>**Duplicate, co-credited.** The issue was first reported by [@blah-blah-cell](https://github.com/blah-blah-cell). My report was closed as a duplicate, and the maintainers added me to this advisory as reporter.
 
 ## Duplicates (already fixed)
 
@@ -40,7 +42,6 @@ I am not credited on these (except where noted); they are listed for the record 
 
 | Fixed | Package | Advisory / fix | Patched | Note |
 |---|---|---|---|---|
-| 2026-12-02 | `axios` (npm) | No advisory published yet; fixed in [axios/axios#11472](https://github.com/axios/axios/pull/11472) and [axios/axios#11517](https://github.com/axios/axios/pull/11517) | `0.36.0`<br>`1.22.0` | Closed as a duplicate of an earlier private report; the maintainers added me to that report's advisory, which is not published yet. |
 | 2026-11-12 | `actionview` (RubyGems) | [GHSA-68p9-83h6-5wpj](https://github.com/advisories/GHSA-68p9-83h6-5wpj) / [CVE-2026-126069](https://www.cve.org/CVERecord?id=CVE-2026-126069) | `8.0.5.2`<br>`8.1.4.1` | Closed as a duplicate: another researcher reported it first. |
 
 Machine-readable lists: [advisories.json](advisories.json), [duplicates.json](duplicates.json).
