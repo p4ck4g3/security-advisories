@@ -1,5 +1,58 @@
 [
   {
+    "advisory": "GHSA-563m-v72w-m489",
+    "url": "https://github.com/carrierwaveuploader/carrierwave/security/advisories/GHSA-563m-v72w-m489",
+    "published": "2026-12-21",
+    "repository": "carrierwaveuploader/carrierwave",
+    "summary": "carrierwave: content_type_allowlist approves a type the stored file is never served as (stored XSS on File storage)",
+    "severity": "medium",
+    "cwes": [
+      "CWE-79"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "carrierwave",
+        "vulnerable": "< 3.1.5",
+        "patched": "3.1.5"
+      },
+      {
+        "ecosystem": "RubyGems",
+        "package": "carrierwave",
+        "vulnerable": ">= 4.0.0.beta, < 4.0.0.rc2",
+        "patched": "4.0.0.rc2"
+      }
+    ]
+  },
+  {
+    "advisory": "GHSA-r5h3-w88f-vgwr",
+    "url": "https://github.com/carrierwaveuploader/carrierwave/security/advisories/GHSA-r5h3-w88f-vgwr",
+    "published": "2026-12-21",
+    "repository": "carrierwaveuploader/carrierwave",
+    "summary": "CarrierWave remote URL download reads the whole body into memory and the cache before size_range is checked",
+    "severity": "medium",
+    "cwes": [
+      "CWE-400",
+      "CWE-770"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "carrierwave",
+        "vulnerable": "< 3.1.5",
+        "patched": "3.1.5"
+      },
+      {
+        "ecosystem": "RubyGems",
+        "package": "carrierwave",
+        "vulnerable": ">= 4.0.0.beta, < 4.0.0.rc2",
+        "patched": "4.0.0.rc2"
+      }
+    ]
+  },
+  {
     "advisory": "GHSA-fr63-34gf-g4xj",
     "url": "https://github.com/excon/excon/security/advisories/GHSA-fr63-34gf-g4xj",
     "published": "2026-12-19",
