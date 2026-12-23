@@ -1,5 +1,43 @@
 [
   {
+    "advisory": "GHSA-g9rf-rjhq-wqqj",
+    "url": "https://github.com/puma/puma/security/advisories/GHSA-g9rf-rjhq-wqqj",
+    "published": "2026-12-23",
+    "repository": "puma/puma",
+    "summary": "Chunked request bodies with very small chunks allow one client to stall other connections",
+    "severity": "high",
+    "cwes": [
+      "CWE-400"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "puma",
+        "vulnerable": "< 7.2.5",
+        "patched": "7.2.5"
+      },
+      {
+        "ecosystem": "RubyGems",
+        "package": "puma",
+        "vulnerable": ">= 8.0.0, < 8.0.6",
+        "patched": "8.0.6"
+      },
+      {
+        "ecosystem": "RubyGems",
+        "package": "puma",
+        "vulnerable": ">= 8.1.0, < 8.1.5",
+        "patched": "8.1.5"
+      },
+      {
+        "ecosystem": "RubyGems",
+        "package": "puma",
+        "vulnerable": ">= 8.2.0, < 8.2.1",
+        "patched": "8.2.1"
+      }
+    ]
+  },
+  {
     "advisory": "GHSA-vwp8-gcp6-rrjw",
     "url": "https://github.com/axios/axios/security/advisories/GHSA-vwp8-gcp6-rrjw",
     "published": "2026-12-21",
