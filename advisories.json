@@ -1,5 +1,25 @@
 [
   {
+    "advisory": "GHSA-v6f4-g4fj-6x42",
+    "url": "https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-v6f4-g4fj-6x42",
+    "published": "2026-12-24",
+    "repository": "sparklemotion/nokogiri",
+    "summary": "Quadratic parse time in `DocumentFragment.parse` without a context node",
+    "severity": "medium",
+    "cwes": [
+      "CWE-407"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "RubyGems",
+        "package": "nokogiri",
+        "vulnerable": "< 1.19.8",
+        "patched": "1.19.8"
+      }
+    ]
+  },
+  {
     "advisory": "GHSA-g9rf-rjhq-wqqj",
     "url": "https://github.com/puma/puma/security/advisories/GHSA-g9rf-rjhq-wqqj",
     "published": "2026-12-23",

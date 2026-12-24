@@ -8,6 +8,7 @@ coordinated disclosure are not included until they are public.
 
 | Published | Package | Advisory | Severity | Vulnerable | Patched | Credit |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | `nokogiri` (RubyGems) | [GHSA-v6f4-g4fj-6x42](https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-v6f4-g4fj-6x42)<br>Quadratic parse time in `DocumentFragment.parse` without a context node | Medium | `< 1.19.8` | `1.19.8` | Reporter |
 | 2026-12-23 | `puma` (RubyGems) | [GHSA-g9rf-rjhq-wqqj](https://github.com/puma/puma/security/advisories/GHSA-g9rf-rjhq-wqqj)<br>Chunked request bodies with very small chunks allow one client to stall other connections | High | `< 7.2.5`<br>`>= 8.0.0, < 8.0.6`<br>`>= 8.1.0, < 8.1.5`<br>`>= 8.2.0, < 8.2.1` | `7.2.5`<br>`8.0.6`<br>`8.1.5`<br>`8.2.1` | Reporter |
 | 2026-12-21 | `axios` (npm) | [GHSA-vwp8-gcp6-rrjw](https://github.com/axios/axios/security/advisories/GHSA-vwp8-gcp6-rrjw)<br>Axios Node.js HTTP adapter uses proxy environment variables inherited from a polluted Object.prototype | High | `>= 1.0.0, <= 1.21.0`<br>`>= 0.14.0, <= 0.34.0` | `1.22.0`<br>`0.36.0` | Reporter [³](#note-3) |
 | 2026-12-21 | `carrierwave` (RubyGems) | [GHSA-563m-v72w-m489](https://github.com/carrierwaveuploader/carrierwave/security/advisories/GHSA-563m-v72w-m489)<br>carrierwave: content_type_allowlist approves a type the stored file is never served as (stored XSS on File storage) | Medium | `< 3.1.5`<br>`>= 4.0.0.beta, < 4.0.0.rc2` | `3.1.5`<br>`4.0.0.rc2` | Reporter |
