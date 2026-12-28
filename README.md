@@ -3,8 +3,9 @@
 Public security advisories for open-source packages that I reported (or contributed to as analyst),
 published by the projects' maintainers through GitHub Security Advisories.
 
-Only advisories the maintainers have already published are listed here. Reports still under
-coordinated disclosure are not included until they are public.
+The main table lists only advisories the maintainers have already published. Reports the maintainers
+made public without an advisory are in a [separate section](#public-without-an-advisory). Reports still
+under coordinated disclosure are not included until they are public.
 
 | Published | Package | Advisory | Severity | Vulnerable | Patched | Credit |
 |---|---|---|---|---|---|---|
@@ -37,6 +38,15 @@ Notes:
 2. <a id="note-2"></a>**Moved upstream.** I reported this to `image_processing`. The maintainer fixed the root cause in `mini_magick` and published the advisory there, crediting me as reporter.
 3. <a id="note-3"></a>**Duplicate, co-credited.** The issue was first reported by [@blah-blah-cell](https://github.com/blah-blah-cell). My report was closed as a duplicate, and the maintainers added me to this advisory as reporter.
 
+## Public without an advisory
+
+Reports of mine that the maintainers disclosed in a public pull request, crediting me, without publishing
+a security advisory.
+
+| Public since | Package | Fix | Vulnerable | Patched | Credit |
+|---|---|---|---|---|---|
+| 2026-12-28 | `python-hcl2` (PyPI) | [amplify-education/python-hcl2#379](https://github.com/amplify-education/python-hcl2/pull/379)<br>`hq` restricted evaluator sandbox escape allows arbitrary Python execution, and `::` in a query activates the evaluator without a flag | `8.3.0` | Not released yet (pull request open) | Reporter |
+
 ## Duplicates (already fixed)
 
 Reports of mine that were closed as duplicates of an earlier report and are fixed in a released version.
@@ -46,4 +56,4 @@ I am not credited on these (except where noted); they are listed for the record 
 |---|---|---|---|---|
 | 2026-11-12 | `actionview` (RubyGems) | [GHSA-68p9-83h6-5wpj](https://github.com/advisories/GHSA-68p9-83h6-5wpj) / [CVE-2026-126069](https://www.cve.org/CVERecord?id=CVE-2026-126069) | `8.0.5.2`<br>`8.1.4.1` | Closed as a duplicate: another researcher reported it first. |
 
-Machine-readable lists: [advisories.json](advisories.json), [duplicates.json](duplicates.json).
+Machine-readable lists: [advisories.json](advisories.json), [no-advisory.json](no-advisory.json), [duplicates.json](duplicates.json).
