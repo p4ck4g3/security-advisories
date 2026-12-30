@@ -57,6 +57,7 @@
       "CWE-400"
     ],
     "credit": "reporter",
+    "cve": "CVE-2026-162730",
     "affected": [
       {
         "ecosystem": "RubyGems",
