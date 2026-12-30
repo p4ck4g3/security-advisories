@@ -1,5 +1,32 @@
 [
   {
+    "advisory": "GHSA-g5mc-xhv5-hcc3",
+    "url": "https://github.com/notypecheck/passlib/security/advisories/GHSA-g5mc-xhv5-hcc3",
+    "published": "2026-12-30",
+    "repository": "notypecheck/passlib",
+    "summary": "passlib: new TOTP keys and salts hold less than half of the random bits they should",
+    "severity": "medium",
+    "cwes": [
+      "CWE-331"
+    ],
+    "credit": "reporter",
+    "affected": [
+      {
+        "ecosystem": "PyPI",
+        "package": "passlib",
+        "vulnerable": ">= 1.5, <= 1.9.6",
+        "patched": "1.10.0"
+      },
+      {
+        "ecosystem": "PyPI",
+        "package": "libpass",
+        "vulnerable": ">= 1.7.5, <= 1.9.6",
+        "patched": "1.10.0"
+      }
+    ],
+    "note": "The advisory lists no patched version. The maintainer's 1.10.0 release notes state the fix is included."
+  },
+  {
     "advisory": "GHSA-v6f4-g4fj-6x42",
     "url": "https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-v6f4-g4fj-6x42",
     "published": "2026-12-24",
